@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  //event 객체명은 사용자 정의
+  $(".test a").click(function(e){
+    //href값을 못 읽어들이게
+    e.preventDefault();
+  });
+});
+</script>
+</head>
+<body>
+
+ <a href="http://naver.com">naver</a> 
+ 
+<section class="test">
+  <a href="#">Go to W3Schools.com</a>
+</section>
+
+<p>The preventDefault() method will prevent the link above from following the URL.</p>
+
+</body>
+</html>

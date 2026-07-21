@@ -1,0 +1,69 @@
+/* =========================
+   Reset CSS (Modern)
+========================= */
+
+/* 기본 박스 모델 */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  vertical-align: top;
+}
+
+/* 기본 설정 */
+html, body {
+  height: 100%;
+}
+
+body {
+  line-height: 1.5;
+  color: #333;
+  font-size: 16px;
+}
+
+/* 리스트 */
+ul, ol {
+  list-style: none;
+}
+
+/* 링크 */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 이미지 & 미디어 */
+img, picture, video, canvas {
+  display: block;
+  max-width: 100%;
+}
+
+/* 테이블 */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* 폼 요소 */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 버튼 커서 */
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+/* textarea */
+textarea {
+  resize: none;
+}
+
+/* address */
+address {
+  font-style: normal;
+}

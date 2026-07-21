@@ -1,0 +1,139 @@
+
+/* 웹폰트 : 프리텐더드 */
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+
+header.pc{
+  width:100%;
+  height:auto;
+  border:10px solid black;
+}
+
+header.pc div.inner{
+  width:100%;
+  height:100%;
+  margin:0 auto;
+  border:10px solid red;
+  position: relative;
+}
+
+header.pc div.inner h1.pc-logo{
+border:1px solid orchid;
+/* 문단 안쪽 내용을 정렬시키고자 할때 사용됨 */
+/* 텍스트 및 인라인 요소들이 한꺼번에 정렬됨. 즉 문단내의 컨텐츠들 정렬시 필요 */
+text-align: center;
+background:yellow;
+padding-top:20px;
+padding-bottom:20px;
+}
+
+header.pc div.inner h1.pc-logo img{
+border:1px solid greenyellow;
+width:100px;
+}
+
+/* top navigation */
+header.pc div.inner nav{
+  border:1px solid rgb(231, 64, 211);
+}
+
+header.pc div.inner nav ul{
+  border:1px solid rgb(11, 173, 24);
+  text-align: center;
+}
+
+header.pc div.inner nav ul li{
+  border:1px solid rgb(162, 162, 25);
+  /* 수평구조 : 사이에 여백이 6px 이상 */
+  /* display:inline or inline-block */
+  display:inline-block;
+}
+
+/* a는 인라인 요소 */
+header.pc div.inner nav ul li a{
+  font-family: 'Pretendard';
+  color:#222222;
+  font-weight: 400;
+  font-size:20px;
+  border:1px solid rgb(11, 173, 24);
+  padding:10px 50px;
+  background:pink;
+  /* width, height, margin, padding, text-align은 인라인에 적용안됨. */
+  display:block;
+}
+
+/* top side(로그인/검색어/전체보기) */
+header div.inner div.top-side{
+  border:5px solid plum;
+  /* overflow:hidden; */
+  /* 자유로운 배치, 겹치게 */
+  position:absolute;
+  right:0;
+  top:20px;
+  z-index:10;
+}
+
+header div.inner div.top-side div{
+  width:50px;
+  height:50px;
+  float:left;
+  margin-right:10px;
+  /* background:lightskyblue; */
+  border:1px solid black;
+}
+
+header div.inner div.top-side div.login{
+  border:1px solid rgb(157, 141, 246);
+  background:url(../login.png) no-repeat 50% 50%;
+  background-size:35px;
+}
+header div.inner div.top-side div.search{
+  border:1px solid rgb(49, 185, 12);
+  background:url(../search.png) no-repeat 50% 50%;
+  background-size:35px;
+}
+
+div.fullmenu{
+  border:1px solid rgb(252, 27, 109);
+  width:100%;
+  height:auto;
+  background:rgb(220, 244, 166);
+}
+
+div.fullmenu div.FullMenu{
+  z-index:100;
+  border:5px solid lawngreen;
+  width:50px;
+  height:50px;
+  position:absolute;
+  right:35px;
+  top:45px;
+}
+
+div.fullmenu div.FullMenu a{
+  /* background:lavender; */
+  background:url(../fullmenu.png) no-repeat 50% 50%;
+  background-size:35px;
+  width:100%;
+  height:100%;
+  display:block;
+}
+
+div.fullmenu div.FullMenu a.active{
+  /* background:lavender; */
+  background:url(../close.gif) no-repeat 50% 50%;
+  background-size:35px;
+  width:100%;
+  height:100%;
+  display:block;
+}
+
+
+
+
+

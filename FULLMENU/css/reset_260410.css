@@ -1,0 +1,23 @@
+/* reset.css : 초기화 작업(모든 페이지에 적용) */
+/* "*" : 모든 요소들(문단 요소들 + 인라인 요소들) */
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  /* 인라인 요소들 아래에 기본 여백을 없애기 위함 */
+  vertical-align: top;
+}
+
+ol, ul{
+  list-style:none;
+}
+
+a{
+  font-family: "맑은 고딕", sans-serif;
+  /* 16px : 14px */
+  font-size:0.88em;
+  color:#666;
+  /* 글자 장식 효과를 없음으로 하면 꾸미기 효과가 없어져서 밑줄이 사라짐 */
+  text-decoration: none;
+}
+

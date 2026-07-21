@@ -1,0 +1,307 @@
+/* common.css */
+
+/* header */
+/* pc */
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Pretendard';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperozi';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperozi';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-5Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperozi';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperozi';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperozi';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+
+
+header {
+  width: 100%;
+  height: 162px;
+  background-color: rgba(234, 233, 233, 0.5);
+  background: url('../images/common/header_bg.png') repeat-x 0 0;
+  position: absolute;
+  z-index: 10;
+}
+
+
+header>div.inner {
+  width: 80%;
+  height: 100%;
+  max-width: 1720px;
+  /* border: 5px solid rgb(255, 78, 47); */
+  /* 문단 자체를 중앙으로 쏠리게 */
+  /* 해상도가 바뀌더라도 항상 수평 중앙 정렬되어 있게 함 */
+  margin: 0 auto;
+  position: relative;
+}
+
+/* 미디어쿼리 */
+/* 해상도별 css적용(if문과 유사)*/
+@media all and (min-width:1800px) and (max-width:2560px) {
+  header>div.inner {
+    width: 80%;
+  }
+}
+
+@media all and (min-width:1400px) and (max-width:1799px) {
+  header>div.inner {
+    width: 95%;
+  }
+}
+
+@media all and (min-width:1280px) and (max-width:1399px) {
+  header>div.inner {
+    width: 100%;
+  }
+}
+
+header>div.inner>ul.infoMenu {
+  /* background-color: #f8991e;  */
+  /* border: 1px solid cyan; */
+  text-align: right;
+}
+
+header>div.inner>ul.infoMenu>li {
+  /* border: 1px solid rgb(44, 72, 72); */
+  display: inline-block;
+}
+
+header>div.inner>ul.infoMenu>li a {
+  /* border: 1px solid rgb(44, 72, 72); */
+  font-family: 'Pretendard';
+  font-size: 12px;
+  display: inline-block;
+  padding: 8px 10px;
+  color: #2a2b2c;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+header>div.inner>h1.pc-logo {
+  /* border:1px solid green; */
+  /* h1내의 컨텐츠들이 가운데로 쏠리게 */
+  text-align: center;
+}
+
+header>div.inner>h1.pc-logo a {
+  padding: 4px 0 8px;
+  /* h1내의 컨텐츠들이 가운데로 쏠리게 */
+  width: auto;
+  height: auto;
+  display: inline-block;
+  text-align: center;
+}
+
+header>div.inner>h1.pc-logo a img {
+  /* display: inline-block; */
+}
+
+header>div.inner>nav {
+  /* border: 1px solid blue; */
+}
+
+header>div.inner>nav>ul {
+  /* border: 1px solid rgb(202, 230, 23); */
+  text-align: center;
+}
+
+header>div.inner>nav>ul>li {
+  /* border: 1px solid rgb(204, 234, 31); */
+  display: inline-block;
+}
+
+header>div.inner>nav>ul>li a {
+  color: #1e1e1d;
+  font-family: Pretendard, sans-serif;
+  font-size: 20px;
+  padding: 5px 40px 15px;
+  display: block;
+}
+
+.SubMenu {
+  display: none;
+}
+
+.FullMenu a.active {
+  background: #333;
+  color: #fff;
+}
+
+
+
+header>div.inner>div.FullMenu {
+  /* border:1px solid orchid; */
+  /* 겹치게 : position활용 */
+  position: absolute;
+  left: 0;
+  top: 20px;
+  width: 50px;
+  height: 50px;
+  z-index: 100;
+}
+
+header>div.inner>div.RightArea {
+  /* border:1px solid orchid; */
+  position: absolute;
+  text-align: right;
+  right: 0;
+  top: 20px;
+  z-index: 100;
+}
+
+header>div.inner>div.RightArea ul {
+  /* border:1px solid orchid; */
+  float: left;
+}
+
+header>div.inner>div.RightArea ul li {
+  /* border:1px solid orchid; */
+  /* 수평구조, 사이에 여백 */
+  background: url(../images/common/top_menu_line.png) no-repeat 0 33px;
+  display: inline-block;
+}
+
+header div.inner div.RightArea ul li:first-child {
+  background: none;
+}
+
+header>div.inner>div.RightArea ul li a {
+  /* border:1px solid orchid; */
+  color: #1e1e1d;
+  font-family: Pretendard, sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  padding: 23px 4px 23px 8px;
+  display: inline-block;
+}
+
+
+header>div.inner>div.RightArea div.FullMenu {
+  /* border:1px solid orchid; */
+  float: left;
+}
+
+header>div.inner>div.RightArea div.FullMenu a {
+  width: 50px;
+  height: 50px;
+  /* background:yellow; */
+  background: url(../images/common/header_FullMenu.png) no-repeat 50% 50%;
+  /* background-size: 100%; */
+  display: inline-block;
+  margin-top: 10px;
+}
+
+
+header>div.inner>div.RightArea div.FullMenu a span {
+  display: none;
+}
+
+
+/* 닫기 아이콘 보이게하기 위하여 클래스 생성해 둠 */
+header>div.inner>div.RightArea div.FullMenu a.active {
+  background: url(../images/common/close.gif) no-repeat 50% 50%;
+}
+
+/* 펼쳐지는 서브메뉴들(처음에는 숨기게) */
+header>div.inner>div.RightArea div.SubMenu {
+  border: 1px solid greenyellow;
+  background: rgba(233, 235, 137, 0.4);
+  width: 40%;
+  height: auto;
+   border-radius: 15px;
+  /* display:none; */
+  position: absolute;
+  right: 20px;
+  top: 70px;
+}
+
+header>div.inner>div.RightArea div.SubMenu ul {
+padding: 5px 10px;
+
+}
+
+header>div.inner>div.RightArea div.search {
+  float: left;
+  width: 50px;
+  height: 50px;
+  /* background:yellow; */
+  background: url(../images/common/header_search.png) no-repeat 50% 50%;
+  margin-top: 10px;
+  /* background-size: 100%; */
+  /* display:inline-block; */
+}
+
+/* tablet */
+/* mobile */
+
+/* footer */
+/* pc*/
+/* tablet */
+/* mobile */

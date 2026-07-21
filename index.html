@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="세상의 모든 여행을 가볍고 즐겁게, 여행진심 노랑풍선">
+  <title>여행이 가벼워지다 노랑풍선</title>
+  <link rel="stylesheet" href="./css/import.css">
+  <link rel="shortcut icon" href="./images/favicon.png" type="image/x-icon">
+  <!-- <link rel="stylesheet" type="text/css" href="css/demo.css" /> -->
+  <link rel="stylesheet" type="text/css" href="css/set2.css" />
+
+  <!-- Swiper JS&CSS -->
+  <script src="./swiper-5/swiper-5/package/js/swiper.js"></script>
+  <link rel="stylesheet" href="./swiper-5/swiper-5/package/css/swiper.css">
+
+<!-- 전체메뉴 -->
+  <!-- jQuery 하나만 사용 -->
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+
+      <ul class="infoMenu">
+        <li><a href="#">로그인</a></li>
+        <li><a href="#">회원가입</a></li>
+        <li><a href="#">예약확인/결제</a></li>
+        <li><a href="#">고객센터</a></li>
+      </ul>
+
+      <h1 class="pc-logo"><a href="index.html"><img src="./images/common/Logo1.png" alt="로고"></a></h1>
+
+      <nav>
+        <ul>
+          <li><a href="#">해외 / 국내</a></li>
+          <li><a href="#">패키지 / 자유</a></li>
+          <li><a href="#">항공 / 숙박</a></li>
+          <li><a href="#">프리미엄 / 테마 / 투어</a></li>
+          <li><a href="#">KTX / 렌터카</a></li>
+          <li><a href="#">기업 / 단체</a></li>
+        </ul>
+      </nav>
+
+
+      <div class="RightArea">
+        <ul class="SideMenu">
+          <li><a href="#">MD추천</a></li>
+          <li><a href="#">5월연휴</a></li>
+          <li><a href="#">특가</a></li>
+          <li><a href="#">이달의 혜택</a></li>
+          <li><a href="#">여행기획전</a></li>
+        </ul>
+
+        <div class="FullMenu"><a href="#"><span>전체메뉴</span></a></div>
+        <div class="search"></div>
+
+      </div>
+
+    </div> <!-- header inner-->
+
+  </header>
+  <section id="visual">
+    <!-- Swiper -->
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="inner">
+            <!-- 왼쪽 -->
+            <h2>여행이 가벼워지다</h2>
+
+            <!-- 오른쪽 -->
+            <!-- <div class="RightArea">
+              <p class="MainBox">어디로 떠날까요</p>
+              <p>여행지</p>
+              <p>숙소</p>
+              <p class="icon-location"><img src="./images/common/icon-location.png" alt="new">가고 싶은 곳이 어디세요?</p>
+              <p class="icon-Calendar"><img src="./images/common/icon-Calendar.png" alt="new">언제출발할까요?</p>
+              <p class="cta"><a href="#">검색하기</a></p>
+            </div> -->
+
+          </div> <!--//inner-->
+
+        </div>
+        <div class="swiper-slide">
+          <div class="inner">
+            <!-- 왼쪽 -->
+            <h2>여행이 즐거워지다</h2>
+
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="inner">
+            <!-- 왼쪽 -->
+            <h2>여행이 행복해지다</h2>
+
+          </div>
+        </div>
+      </div>
+      <!-- Add Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper1 = new Swiper('.swiper-container', {
+      speed: 1500,
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      autoplay: {
+        delay: 4000,
+        disableOnInteraction: false,
+      },
+    });
+  </script>
+
+
+  <section id="c01">
+    <div class="section-title">
+      <h3>당신을 위한 맞춤 여행</h3>
+      <!-- Swiper -->
+      <div class="swiper-container2">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_01.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_02.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_03.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_01.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_02.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_03.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+          <div class="swiper-slide">
+            <figure><img src="./images/contents/c01_01_01.png" alt="노랑풍선">
+            </figure>
+          </div>
+
+
+        </div>
+
+        <!-- Add Pagination -->
+        <div class="swiper-pagination2"></div>
+        <!-- Add Arrows -->
+        <div class="swiper-button-next2"></div>
+        <div class="swiper-button-prev2"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper2 = new Swiper('.swiper-container2', {
+
+      slidesPerView: 'auto',
+      centeredSlides: true,
+      spaceBetween: 10,
+      // init: false,
+      pagination: {
+        el: '.swiper-pagination2',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next2',
+        prevEl: '.swiper-button-prev2',
+      },
+      breakpoints: {
+        640: {
+          slidesPerView: 2,
+          spaceBetween: 20,
+        },
+        768: {
+          slidesPerView: 4,
+          spaceBetween: 40,
+        },
+        1280: {
+          slidesPerView: 'auto',
+          centeredSlides: true,
+          spaceBetween: 20,
+          loop: true,
+        },
+      }
+    });
+  </script>
+
+  <section id="c02">
+    <div class="outer">
+      <div class="swiper-button-next swiper-button-next3"></div>
+      <div class="swiper-button-prev swiper-button-prev3"></div>
+
+      <div class="inner">
+
+        <div class="section-title">
+          <h3>유럽 어디까지 가봤니?</h3>
+
+          <div class="box-title1">
+            <div class="box-title1-image"><img src="./images/contents/c02_02_02.png" alt="여인들"></div>
+            <p class="b01">지금 ‘스페인’은 축제중</p>
+            <p class="l01">4월의 축제의 현장으로 떠나 보세요</p>
+          </div>
+          <!-- Swiper -->
+          <div class="swiper-container3">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_01.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>스페인/포루투갈 9/10일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">2,890,000 원~</p>
+                  <p class="discount">50,000원 추가할인</p>
+                  <p class="subtopic">여행하기 최적의 봄 스페인</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_02.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>동유럽(체코/오스트리아/헝가리) 9일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">3,590,000 원~</p>
+                  <p class="discount">70,000원 추가할인</p>
+                  <p class="subtopic">동화속 풍경을 거닐다</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_03.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>스위스 9일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">3,890,000 원~</p>
+                  <p class="discount">70,000원 추가할인</p>
+                  <p class="subtopic">융프라우에서 아침을 맞이하다</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_04.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>이탈리아 9/10일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">3,230,000 원~</p>
+                  <p class="discount">70,000원 추가할인</p>
+                  <p class="subtopic">낭만이 가득한 이탈리아</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_01.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>스페인/포루투갈 9/10일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">2,890,000 원~</p>
+                  <p class="discount">50,000원 추가할인</p>
+                  <p class="subtopic">여행하기 최적의 봄 스페인</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_02.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>스페인/포루투갈 9/10일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">2,890,000 원~</p>
+                  <p class="discount">50,000원 추가할인</p>
+                  <p class="subtopic">여행하기 최적의 봄 스페인</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_03.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>스페인/포루투갈 9/10일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">2,890,000 원~</p>
+                  <p class="discount">50,000원 추가할인</p>
+                  <p class="subtopic">여행하기 최적의 봄 스페인</p>
+                </figcaption>
+              </div>
+
+            </div>
+            <!-- Add Arrows -->
+          </div>
+        </div>
+
+
+      </div><!-- 콘텐츠 정렬 c02-inner-->
+    </div> <!-- 전체 영역 c02 outer-->
+  </section>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper3 = new Swiper('.swiper-container3', {
+
+      slidesPerView: '4',
+      // centeredSlides: true,
+      spaceBetween: 10,
+      // init: false,
+      pagination: {
+        el: '.swiper-pagination3',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next3',
+        prevEl: '.swiper-button-prev3',
+      },
+      breakpoints: {
+        640: {
+          slidesPerView: 2,
+          spaceBetween: 50,
+        },
+        768: {
+          slidesPerView: 3,
+          spaceBetween: 33,
+        },
+        1280: {
+          slidesPerView: 4,
+          // centeredSlides: true,
+          spaceBetween: 24,
+          loop: true,
+        },
+      }
+    });
+  </script>
+
+  <section id="c03">
+    <div class="outer">
+      <div class="swiper-button-next swiper-button-next4"></div>
+      <div class="swiper-button-prev swiper-button-prev4"></div>
+
+      <div class="inner">
+
+        <div class="section-title">
+          <h3>새롭게 떠오르는 여행지</h3>
+
+          <div class="box-title02">
+            <div class="box-title2-image"><img src="./images/contents/c03_01_01.png" alt="괌"></div>
+            <p class="b02">가족여행의 가장 완벽한 휴양지 ‘괌’</p>
+            <p class="l02">4월의 한정 해택으로 지금 바로 떠나 보세요</p>
+          </div>
+          <!-- Swiper -->
+          <div class="swiper-container4">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_01.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>코타키나발루 4/5일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">769,000 원~</p>
+                  <p class="discount">30,000원 추가할인</p>
+                  <p class="subtopic">NO쇼핑, 반딧불, 블루모스크사원</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_02.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>홍콩/마카오 3/4일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">769,000 원~</p>
+                  <p class="discount">10,000원 추가할인</p>
+                  <p class="subtopic">여자유여행자들의 천국</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_03.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>대만 타이난 3/4일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">799,000 원~</p>
+                  <p class="discount">20,000원 추가할인</p>
+                  <p class="subtopic">대만에서 가장 오래된 도시</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_04.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>장가계 4/5/6일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">899,900 원~</p>
+                  <p class="discount">20,000원 추가할인</p>
+                  <p class="subtopic">지상의 무릉도원</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_01.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>코타키나발루 4/5일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">769,000 원~</p>
+                  <p class="discount">30,000원 추가할인</p>
+                  <p class="subtopic">NO쇼핑, 반딧불, 블루모스크사원</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_02.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>홍콩/마카오 3/4일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">769,000 원~</p>
+                  <p class="discount">10,000원 추가할인</p>
+                  <p class="subtopic">여자유여행자들의 천국</p>
+                </figcaption>
+              </div>
+
+              <div class="swiper-slide">
+                <figure><img src="./images/contents/c02_03_03.png" alt="노랑풍선">
+                </figure>
+                <figcaption>
+                  <h4>대만 타이난 3/4일</h4>
+                  <p class="Schedule">26.06,01(월) </p>
+                  <p class="amount">799,000 원~</p>
+                  <p class="discount">20,000원 추가할인</p>
+                  <p class="subtopic">대만에서 가장 오래된 도시</p>
+                </figcaption>
+              </div>
+
+            </div>
+            <!-- Add Arrows -->
+          </div>
+        </div>
+
+
+      </div><!-- 콘텐츠 정렬 c03-inner-->
+    </div> <!-- 전체 영역 c03 outer-->
+  </section>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper4 = new Swiper('.swiper-container4', {
+
+      slidesPerView: '4',
+      // centeredSlides: true,
+      spaceBetween: 10,
+      // init: false,
+      pagination: {
+        el: '.swiper-pagination4',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next4',
+        prevEl: '.swiper-button-prev4',
+      },
+      breakpoints: {
+        640: {
+          slidesPerView: 2,
+          spaceBetween: 50,
+        },
+        768: {
+          slidesPerView: 3,
+          spaceBetween: 33,
+        },
+        1280: {
+          slidesPerView: 4,
+          // centeredSlides: true,
+          spaceBetween: 24,
+          loop: true,
+        },
+      }
+    });
+  </script>
+
+  <section id="c04">
+    <div class="outer">
+      <div class="inner">
+
+        <div class="section-title">
+          <h3>지금 떠나야 하는 국내</h3>
+
+          <div class="box-title03">
+            <div class="box-title3-image"><img src="./images/contents/c04-01-01.png" alt="자동차"></div>
+            <p class="b03">아직도 가보지 못한 우리나라. 국내여행의 모든 것</p>
+          </div>
+          <div class="c04-contents">
+            <div class="card-list">
+              <figure class="card"><img src="./images/contents/C04-02-01.png" alt="한국여행1">
+                <figcaption>
+                  <p class="subtopic">역사/문화</p>
+                </figcaption>
+              </figure>
+
+              <figure class="card"><img src="./images/contents/C04-02-02.png" alt="한국여행2">
+                <figcaption>
+                  <p class="subtopic">자연/힐링</p>
+                </figcaption>
+              </figure>
+
+              <figure class="card"><img src="./images/contents/C04-02-03.png" alt="한국여행3">
+                <figcaption>
+                  <p class="subtopic">도시/쇼핑</p>
+                </figcaption>
+              </figure>
+
+              <figure class="card"><img src="./images/contents/C04-02-04.png" alt="한국여행4">
+                <figcaption>
+                  <p class="subtopic">핫플레이스</p>
+                </figcaption>
+              </figure>
+
+              <figure class="card"><img src="./images/contents/C04-02-05.png" alt="한국여행5">
+                <figcaption>
+                  <p class="subtopic">테마/감성</p>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="map"><img src="./images/contents/C04-03-01.png" alt="서울여행">
+            </div>
+          </div>
+        </div>
+        <!-- Add Arrows -->
+
+      </div><!-- 콘텐츠 정렬 c04-inner-->
+    </div> <!-- 전체 영역 c04 outer-->
+  </section>
+
+  <section id="c05">
+    <div class="outer">
+      <div class="swiper-button-next swiper-button-next5"></div>
+      <div class="swiper-button-prev swiper-button-prev5"></div>
+
+      <div class="inner">
+
+        <div class="section-title">
+          <h3>망설이면 솔드아웃!</h3>
+          <img src="./images/contents/yellow_font01.png" alt="옐로팡딜">
+        </div>
+
+        <div class="box-title05">
+          노랑풍선과 함께 떠나는 최고의 가성비 여행!
+        </div>
+        <div class="yellow-box">
+          <img src="./images/contents/c05-01-02.png" alt="옐로팡딜 풍선">
+
+          <!-- Swiper -->
+          <div class="swiper-container5">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+
+                <figure><a href="#"><img src="./images/contents/c05-03-01.png" alt="발리"></a>
+                  <figcaption>
+                    <div class="info-container">
+                      <p class="tag01"> 선착순 특가 </p>
+                      <p class="count01">잔여 46석 | 50명 한정</p>
+                    </div>
+                    <h4>[패키지] 발리 6일</h4>
+                    <p class="Schedule">- 1일 자유일정 <br>- 우붓마을&전통시장 관광<br>- 전통안마 1시간</p>
+                    <p class="discount">최대 5만원 즉시할인</p>
+
+                    <div class="price-wrap">
+                      <p class="amount01">999,900원~</p>
+                      <p class="amount02">949,900 원~</p>
+                      <p class="reservation">예약하기</p>
+                    </div>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+            <!-- Add Arrows -->
+          </div>
+        </div>
+
+
+
+      </div><!-- 콘텐츠 정렬 c05-inner-->
+    </div> <!-- 전체 영역 c05 outer-->
+  </section>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper5 = new Swiper('.swiper-container5', {
+
+      slidesPerView: '1',
+      // centeredSlides: true,
+      spaceBetween: 10,
+      // init: false,
+      pagination: {
+        el: '.swiper-pagination5',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next5',
+        prevEl: '.swiper-button-prev5',
+      },
+
+    });
+  </script>
+
+  <section id="c06">
+    <div class="outer">
+      <div class="inner">
+
+        <div class="section-title">
+          <h3>여행의 새로운 시선</h3>
+
+          <div class="grid">
+            <figure class="effect-duke">
+              <img src="./images/contents/27.jpg" alt="img27" />
+              <figcaption>
+                <h4>현시점에서<br>가장 합리적인 상품</h4>
+                <p>자세히 보기</p>
+                <a href="#"></a>
+              </figcaption>
+            </figure>
+            <figure class="effect-duke">
+              <img src="./images/contents/17.jpg" alt="img17" />
+              <figcaption>
+                <h4>온천호텔에서 쉬고<br>설벽 절경을 걸어보세요!</h4>
+                <p>자세히 보기</p>
+                <a href="#"></a>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="grid">
+            <figure class="effect-duke">
+              <img src="./images/contents/27.jpg" alt="img27" />
+              <figcaption>
+                <h4>펄펄 끓는 간헐천과<br>다양한 동식물을 만나봐요!</h4>
+                <p>자세히 보기</p>
+                <a href="#"></a>
+              </figcaption>
+            </figure>
+            <figure class="effect-duke">
+              <img src="./images/contents/17.jpg" alt="img17" />
+              <figcaption>
+                <h4>이야기가 있는 여행<br>지금 떠나보세요.</h4>
+                <p>자세히 보기</p>
+                <a href="#"></a>
+              </figcaption>
+            </figure>
+          </div>
+
+        </div><!-- //section-title -->
+      </div><!-- //inner -->
+    </div><!-- //outer -->
+  </section>
+
+
+  <footer>
+    <div class="footer-wrap">
+
+      <!-- ① 빠른 메뉴 바 -->
+      <div class="footer-quickmenu">
+        <div class="footer-inner">
+          <ul class="BottomMenu">
+            <li><a href="#">고객센터</a></li>
+            <li><a href="#">공지사항</a></li>
+            <li><a href="#">자주하는 질문</a></li>
+            <li><a href="#" class="btn-cta">1:1문의</a></li>
+            <li><a href="#" class="btn-cta">견적문의</a></li>
+            <li><a href="#">여행후기</a></li>
+            <li><a href="#">칭찬합시다</a></li>
+            <li><a href="#">현금영수증</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ② 고객센터 메인 -->
+      <div class="footer-cs-section">
+        <div class="footer-inner">
+          <div class="footer-cs">
+
+            <!-- 왼쪽: 상담시간 -->
+            <div class="cs-info">
+              <h2 class="cs-main-title">노랑풍선 고객센터</h2>
+              <div class="cs-row">
+                <span class="label">상담시간</span>
+                <span class="desc">평일 오전 9시 ~ 오후 6시 (토·일·공휴일 휴무)</span>
+              </div>
+              <div class="cs-row">
+                <span class="desc">해외항공권 변경, 투어&amp;티켓, 렌터카 취소/변경/환불: 평일 오후 5시까지</span>
+              </div>
+              <div class="cs-row">
+                <span class="desc">호텔 취소/변경/환불: 평일 오후 4시까지</span>
+              </div>
+            </div>
+
+            <!-- 오른쪽: 전화번호 -->
+            <div class="cs-phones">
+              <div class="cs-phone-item">
+                <div class="icon">
+                  <img src="./images/common/carrier01.png" alt="패키지여행">
+                </div>
+                <span class="type">패키지여행 상담</span>
+                <a href="tel:15442288" class="number">1544-2288</a>
+              </div>
+              <div class="cs-phone-item">
+                <div class="icon">
+                  <img src="./images/common/airplane01.png" alt="자유여행">
+                </div>
+                <span class="type">자유여행 상담</span>
+                <a href="tel:16443399" class="number">1644-3399</a>
+              </div>
+              <div class="cs-phone-item">
+                <div class="icon">
+                  <img src="./images/common/bag01.png" alt="부산/지방">
+                </div>
+                <span class="type">부산/지방출발 상담</span>
+                <a href="tel:0517130710" class="number">051-713-0710</a>
+              </div>
+              <div class="cs-local-btn">
+                <a href="#">지역별 직통 상담번호 안내</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ③ 하단 구분선 + 회사정보 -->
+      <div class="footer-info-section">
+        <div class="footer-inner">
+
+          <!-- 회사정보 + 고객센터 요약 -->
+          <section class="footer-info">
+            <div class="company-info">
+              <p class="company-name">
+                <span>(주)노랑풍선</span>
+                <span class="kosdaq">KOSDAQ</span>
+                <span class="kosdaq-label">코스닥상장법인</span>
+              </p>
+              <address>
+                대표이사 <a href="#">김진국</a> | 서울특별시 중구 수표로31, 노랑풍선빌딩<br>
+                사업자등록번호 104-80-64440 | 관광사업자등록증번호 제2006-000003호 | 통신판매업신고번호 제2008-서울중구-0278<br>
+                <br>
+                [부산지사] 부산광역시 부산진구 중앙대로668, 9층 912호(부전동, 에이원프라자)<br>
+                사업자등록번호 870-85-01900
+              </address>
+              <p class="insurance">
+                영업배상책임보험가입 총20억원 &nbsp;|&nbsp; 한국관광협회중앙회 여행공제회 공제영업보증가입 15억 1천만원 &nbsp;|&nbsp; 공제기획여행보증가입 7억원
+              </p>
+            </div>
+
+            <div class="cs-summary">
+              <p class="cs-title">고객센터 &gt;</p>
+              <table>
+                <tr><td>패키지여행 상담</td><td><a href="tel:15442288">1544-2288</a></td></tr>
+                <tr><td>자유여행 상담</td><td><a href="tel:16443399">1644-3399</a></td></tr>
+                <tr><td>부산/지방출발 상담</td><td><a href="tel:0517130710">051-713-0710</a></td></tr>
+              </table>
+              <div class="email-section">
+                <table>
+                  <tr><td>대표메일</td><td>master@ybtour.com</td></tr>
+                  <tr><td>판매제휴</td><td>salespartner@ybtour.com</td></tr>
+                  <tr><td>마케팅제휴</td><td>marketing@ybtour.com</td></tr>
+                  <tr><td>대리점문의</td><td>sales.agent@ybtour.co.kr</td></tr>
+                </table>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+
+      <!-- ④ 최하단: 법적 링크 + SNS + 카피라이트 -->
+      <div class="footer-bottom">
+        <div class="footer-inner footer-bottom-inner">
+          <ul class="footer-nav">
+            <li><a href="#">회사소개</a></li>
+            <li><a href="#" class="strong-link">개인정보처리방침</a></li>
+            <li><a href="#">이용약관</a></li>
+            <li><a href="#">여행자보험</a></li>
+            <li><a href="#">대리점안내</a></li>
+            <li><a href="#">오시는길</a></li>
+          </ul>
+          <div class="footer-sns">
+            <a href="#" aria-label="Facebook"><img src="./images/common/icon01_01.png" alt="페이스북"></a>
+            <a href="#" aria-label="Instagram"><img src="./images/common/icon01_02.png" alt="인스타그램"></a>
+            <a href="#" aria-label="YouTube"><img src="./images/common/icon01_03.png" alt="유튜브"></a>
+            <a href="#" aria-label="KakaoTalk"><img src="./images/common/icon01_04.png" alt="카카오톡"></a>
+          </div>
+        </div>
+        <div class="footer-copy">
+          © Yellow Balloon tour. All Rights Reserved.
+        </div>
+      </div>
+
+    </div><!-- //footer-wrap -->
+  </footer>
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전체보기 메뉴(jQuery)</title>
+
+  <!-- jQuery 하나만 사용 -->
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/common.css">
+
+  <style>
+    .SubMenu {
+      display: none;
+    }
+    .FullMenu a.active {
+      background: #333;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+      <h1>로고</h1>
+
+      <nav>
+        <ul>
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">회사소개</a></li>
+        </ul>
+      </nav>
+
+      <div class="FullMenu"><a href="#"><span>전체메뉴</span></a></div>
+
+      <div class="SubMenu">
+        <ul>
+          <li><a href="#">sub01</a></li>
+          <li><a href="#">sub02</a></li>
+          <li><a href="#">sub03</a></li>
+          <li><a href="#">sub04</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <script>
+    $(function(){
+
+      const $fullMenu = $(".FullMenu a");
+      const $subMenu = $(".SubMenu");
+
+      $fullMenu.on("click", function(event){
+        //href값을 읽어들이지 못하게 함.
+        event.preventDefault();
+
+        // 메뉴 토글
+        $subMenu.stop().slideToggle(300);
+
+        // active 클래스 토글
+        //클래스 적용 | 클래스 해제 , 토글
+        //this : 사건 발생된 객체(대상)
+        $(this).toggleClass("active");
+      });
+
+    });
+  </script>
+
+</body>
+</html>
